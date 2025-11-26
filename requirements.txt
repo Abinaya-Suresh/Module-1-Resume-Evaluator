@@ -1,0 +1,30 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic[email]
+google-generativeai
+docling
+pandas
+openpyxl
+motor
+pymongo
+python-dotenv
+aiofiles
+python-docx
+PyPDF2
+
+
+# fastapi==0.104.1
+# uvicorn[standard]==0.24.0
+# python-multipart==0.0.6
+# pydantic[email]==2.5.0
+# google-generativeai==0.3.1
+# docling==2.10.0
+# pandas==2.2.2
+# openpyxl==3.1.2
+# motor==3.3.2
+# pymongo==4.6.0
+# python-dotenv==1.0.0
+# aiofiles==23.2.1
+# python-docx==1.1.0
+# PyPDF2==3.0.1

@@ -1,0 +1,10 @@
+2025-11-06 14:09:29,858 - main - INFO - Job created: Machine Learning Engineer (ID: 690c5ec1c8d9a36e8c16bcb1)
+2025-11-06 14:17:10,052 - main - INFO - Resume uploaded: C:\Users\abina\Desktop\Resume Evaluator - mol-1\uploads\jothinanjundan@gamil.com_20251106141710.pdf
+2025-11-06 14:17:10,823 - main - ERROR - Gemini API error: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-11-06 14:20:27,021 - main - INFO - Resume uploaded: C:\Users\abina\Desktop\Resume Evaluator - mol-1\uploads\jothinanjundan@gamil.com_20251106142027.pdf
+2025-11-06 14:20:27,523 - main - ERROR - Gemini API error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-11-06 14:20:43,534 - main - INFO - Resume uploaded: C:\Users\abina\Desktop\Resume Evaluator - mol-1\uploads\jothinanjundan@gamil.com_20251106142043.pdf
+2025-11-06 14:21:03,714 - main - INFO - Successfully evaluated resume for JOTHI N
+2025-11-06 14:21:04,584 - main - INFO - Evaluation saved to Excel: C:\Users\abina\Desktop\Resume Evaluator - mol-1\reports\resume_evaluations_202511.xlsx
+2025-11-06 14:21:08,068 - main - INFO - Email sent successfully to jothinanjundan@gamil.com
+2025-11-06 14:21:08,069 - main - INFO - Evaluation completed for Jothi N (jothinanjundan@gamil.com): Score 34.5, Status: rejected

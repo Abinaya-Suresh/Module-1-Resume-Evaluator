@@ -1,0 +1,5 @@
+echo env/ >> .gitignore
+echo __pycache__/ >> .gitignore
+echo *.log >> .gitignore
+echo reports/*.xlsx >> .gitignore
+echo uploads/*.pdf >> .gitignore
